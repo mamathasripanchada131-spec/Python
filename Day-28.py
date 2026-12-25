@@ -80,7 +80,7 @@ except Exception as e:
 
 #File and Directory operations are essential to store the data..
 #python provides build-in function --> open()
-'''
+
 #mode of operations --> 'r','w','r+','w+'
 #open(filename,mode) #default mode is 'r'
 try:
@@ -92,7 +92,17 @@ try:
 except Exception as e:
     print(e)
 
+'''
+#Day-29
 
+f= open('new.txt')
+print(f.read())
+f.close()
+
+#Best practise is we will use with statement
+with open('new.txt','r')as file:
+    print(file)
+    print(file.read())
 
 
 
